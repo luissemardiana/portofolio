@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV (B&W) - Luisse Mardiana</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/cv.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+    <div class="action-buttons">
+        <button class="btn btn-primary" onclick="downloadPDF()"><i class="fas fa-download"></i> Download PDF</button>
+        <button class="btn btn-secondary" onclick="window.print()"><i class="fas fa-print"></i> Print CV</button>
+        <a href="index.html" class="btn btn-secondary" style="background-color: var(--border-color);"><i class="fas fa-arrow-left"></i> Back</a>
+    </div>
+
+    <div class="cv-container" id="cv-content">
+        <!-- LEFT COLUMN -->
+        <div class="left-column">
+            <div class="profile-name">
+                <h1>Luisse Mardiana</h1>
+                <h3>Information Systems Student | Web Developer | UI/UX Designer</h3>
+            </div>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i> Lysze149@gmail.com
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i> 082154905462
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i> Yogyakarta
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-github"></i> github.com/luissemardiana
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-linkedin"></i> linkedin.com/in/luisse-mardiana-4a8240427/
+                </div>
+            </div>
+
+            <div class="section-title-left">Technical Skills</div>
+            
+            <div class="skill-category">
+                <h4>Programming Languages</h4>
+                <div class="badges">
+                    <span class="badge">PHP</span>
+                    <span class="badge">HTML5</span>
+                    <span class="badge">CSS3</span>
+                    <span class="badge">JavaScript</span>
+                    <span class="badge">Python</span>
+                    <span class="badge">Java (Basic)</span>
+                    <span class="badge">C++ (Basic)</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h4>Framework & Library</h4>
+                <div class="badges">
+                    <span class="badge">Bootstrap 5</span>
+                    <span class="badge">CodeIgniter</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h4>Database</h4>
+                <div class="badges">
+                    <span class="badge">MySQL</span>
+                    <span class="badge">SQL</span>
+                    <span class="badge">phpMyAdmin</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h4>UI/UX</h4>
+                <div class="badges">
+                    <span class="badge">Figma</span>
+                    <span class="badge">Wireframe</span>
+                    <span class="badge">Prototype</span>
+                    <span class="badge">User Flow</span>
+                    <span class="badge">Responsive Design</span>
+                    <span class="badge">Mobile First Design</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h4>Intelligent Systems</h4>
+                <div class="badges">
+                    <span class="badge">Content-Based Filtering</span>
+                    <span class="badge">Cosine Similarity</span>
+                    <span class="badge">Data Preprocessing</span>
+                    <span class="badge">Machine Learning (Basic)</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h4>Tools</h4>
+                <div class="badges">
+                    <span class="badge">Visual Studio Code</span>
+                    <span class="badge">Git</span>
+                    <span class="badge">GitHub</span>
+                    <span class="badge">XAMPP</span>
+                    <span class="badge">Google Colab</span>
+                    <span class="badge">Canva</span>
+                </div>
+            </div>
+
+            <div class="section-title-left" style="margin-top: 10px;">Soft Skills</div>
+            <ul class="soft-skills-list">
+                <li>Problem Solving</li>
+                <li>Critical Thinking</li>
+                <li>Communication</li>
+                <li>Teamwork</li>
+                <li>Time Management</li>
+                <li>Adaptability</li>
+                <li>Fast Learner</li>
+                <li>Detail Oriented</li>
+            </ul>
+
+            <div class="section-title-left" style="margin-top: 20px;">Languages</div>
+            <ul class="languages-list">
+                <li>Bahasa Indonesia (Native)</li>
+                <li>English (Intermediate)</li>
+            </ul>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="right-column">
+            <div class="section-content">
+                <div class="section-title-right">Professional Summary</div>
+                <p class="summary-text">
+                    Saya merupakan mahasiswa Sistem Informasi yang memiliki ketertarikan dalam pengembangan website, UI/UX Design, dan Artificial Intelligence. Saya memiliki pengalaman membangun aplikasi berbasis web menggunakan PHP dan MySQL mulai dari tahap analisis kebutuhan, desain antarmuka, implementasi sistem, pengujian, hingga deployment. Saya mampu bekerja secara mandiri maupun dalam tim serta selalu berusaha menciptakan aplikasi yang responsif, modern, dan mudah digunakan.
+                </p>
+            </div>
+
+            <div class="section-content">
+                <div class="section-title-right">Education</div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-title">S1 Sistem Informasi</div>
+                        <div class="timeline-subtitle">Universitas Amikom Yogyakarta</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-content">
+                <div class="section-title-right">Experience</div>
+                <div class="timeline">
+                    <div class="timeline-item" style="margin-bottom: 0;">
+                        <div class="timeline-title">Web Developer & UI/UX Designer</div>
+                        <div class="timeline-subtitle">Proyek Akademik</div>
+                        <p class="timeline-desc">
+                            Telah mengerjakan berbagai proyek akademik mulai dari analisis kebutuhan, perancangan UI/UX, pembuatan database, implementasi sistem, pengujian, hingga deployment website.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-content">
+                <div class="section-title-right">Projects</div>
+                <div class="projects-container">
+                    
+                    <div class="project-card">
+                        <div class="project-title">SaladBunda</div>
+                        <div class="project-role">Role: Full Stack Developer</div>
+                        <p class="project-desc">
+                            Website rekomendasi makanan sehat berbasis PHP dan MySQL yang menggunakan metode Content-Based Filtering. Memiliki fitur autentikasi Google, dashboard admin, CRUD data makanan, informasi nutrisi, dan tampilan responsif.
+                        </p>
+                        <div class="project-tech">Teknologi: PHP, HTML, CSS, JavaScript, Bootstrap, MySQL, Google OAuth</div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-title">Nusanutri</div>
+                        <div class="project-role">Role: System Analyst, UI/UX Designer, Full Stack Developer</div>
+                        <p class="project-desc">
+                            Sistem rekomendasi makanan sehat berbasis data nutrisi menggunakan metode Content-Based Filtering dan Cosine Similarity. Menampilkan informasi nutrisi serta dashboard admin untuk pengelolaan data makanan.
+                        </p>
+                        <div class="project-tech">Teknologi: PHP, HTML, CSS, Bootstrap, JavaScript, MySQL, Python</div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-title">Sistem Informasi Manajemen Apotek</div>
+                        <div class="project-role">Role: Full Stack Developer</div>
+                        <p class="project-desc">
+                            Website manajemen apotek untuk mengelola data obat, stok, supplier, transaksi, laporan penjualan, serta dashboard admin menggunakan CodeIgniter dan MySQL.
+                        </p>
+                        <div class="project-tech">Teknologi: PHP, CodeIgniter, Bootstrap, HTML, CSS, JavaScript, MySQL</div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="section-content">
+                <div class="section-title-right">Career Objective</div>
+                <p class="summary-text">
+                    Ingin berkembang sebagai Web Developer atau Full Stack Developer yang mampu membangun aplikasi web modern, aman, responsif, dan memberikan pengalaman pengguna terbaik, serta terus belajar teknologi terbaru.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        function downloadPDF() {
+            const element = document.getElementById('cv-content');
+            const opt = {
+                margin:       0,
+                filename:     'CV_Luisse Mardiana.pdf',
+                image:        { type: 'jpeg', quality: 0.98 },
+                html2canvas:  { scale: 2, useCORS: true },
+                jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
+            };
+
+            // New Promise-based usage:
+            html2pdf().set(opt).from(element).save();
+        }
+
+        // Automatically trigger PDF download when page loads
+        window.onload = function() {
+            setTimeout(() => {
+                downloadPDF();
+            }, 500); // small delay to ensure rendering completes
+        };
+    </script>
+</body>
+</html>
+
+

@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F4F7F9;
+    color: #1A2933;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Subtle editorial radial background */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; width: 100vw; height: 100vh;
+    background: radial-gradient(circle at 10% 10%, rgba(161, 198, 219, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 90% 90%, rgba(230, 237, 242, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 50% 50%, rgba(240, 244, 248, 0.1) 0%, transparent 50%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(122, 150, 166, 0.15);
+    box-shadow: 0 10px 30px rgba(26, 41, 51, 0.06);
+    border-radius: 20px;
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.glass-card:hover {
+    box-shadow: 0 16px 40px rgba(26, 41, 51, 0.10);
+    border-color: rgba(59, 107, 136, 0.4);
+    transform: translateY(-4px);
+}
+
+/* Navigation */
+.nav-glass {
+    background: rgba(244, 247, 249, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(122, 150, 166, 0.15);
+    box-shadow: 0 4px 20px rgba(26, 41, 51, 0.05);
+}
+
+/* Subtle primary Glow for Hover */
+.primary-glow:hover {
+    box-shadow: 0 8px 20px rgba(59, 107, 136, 0.18);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #F0F4F8; 
+}
+::-webkit-scrollbar-thumb {
+    background: #7A96A6; 
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #A1C6DB; 
+}
+
+/* Progress Track */
+.progress-track {
+    background: #C8D6DF;
+    border-radius: 999px;
+    overflow: hidden;
+    height: 8px;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(26, 41, 51, 0.05);
+    transition: width 1s ease-in-out;
+}
+
+/* Ambient Decor Shapes */
+.ambient-shape {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    z-index: -1;
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+/* Intro Screen */
+#intro-screen {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 100000;
+    background: #F4F7F9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 1s cubic-bezier(0.25, 1, 0.5, 1), visibility 1s;
+}
+
+#intro-screen.hidden-intro {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.intro-spline-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.intro-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(244, 247, 249, 0.3) 0%, rgba(244, 247, 249, 0.8) 100%);
+    z-index: 2;
+    pointer-events: none;
+}
+
+.intro-content {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    pointer-events: none;
+}
+
+.intro-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 6vw, 5rem);
+    color: #1A2933;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 1rem;
+    animation: fadeUp 1.5s ease-out forwards;
+}
+
+.intro-subtitle {
+    font-size: 1.1rem;
+    color: #3B6B88;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    animation: fadeUp 1.5s ease-out 0.3s forwards;
+    opacity: 0;
+}
+
+.btn-explore {
+    position: absolute;
+    bottom: 10%;
+    z-index: 4;
+    padding: 14px 40px;
+    background: #3B6B88;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(59, 107, 136, 0.18);
+    transition: all 0.3s ease;
+    animation: fadeUp 1.5s ease-out 0.6s forwards;
+    opacity: 0;
+}
+
+.btn-explore:hover {
+    background: #2E5168;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(59, 107, 136, 0.25);
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/* Inner Marquee Animation */
+.marquee-container-inner {
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+    width: 100%;
+    display: flex;
+    padding: 1rem 0;
+    margin-top: 2rem;
+    border-radius: 12px;
+    background: rgba(230, 237, 242, 0.4); 
+    border: 1px solid rgba(122, 150, 166, 0.15);
+}
+
+.marquee-content {
+    display: flex;
+    animation: marquee 20s linear infinite;
+    gap: 3rem;
+}
+
+.marquee-content span {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #3B6B88;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.marquee-content span::after {
+    content: "✦";
+    color: #A1C6DB;
+    font-size: 1.2rem;
+}
+
+@keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}

@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luisse Mardiana | Portfolio</title>
+    
+    <!-- Google Fonts included in style.css -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Tailwind CSS (CDN for immediate implementation) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#A1C6DB', // Soft Baby Blue
+                            deep: '#3B6B88', // Professional Deep Blue
+                            hover: '#2E5168', // Darker Blue for hover
+                            muted: '#7A96A6' // Muted Blue-Grey
+                        },
+                        bg: {
+                            DEFAULT: '#E6EDF2', // Soft Cool Grey
+                            light: '#F0F4F8', // Very light cool grey for backgrounds
+                            warm: '#F4F7F9' // Almost white with blue tint
+                        },
+                        taupe: '#9BA8B0', // Cool taupe/grey
+                        cream: '#E9EEF2', // Cool cream
+                        charcoal: '#1A2933', // Deep blue-charcoal
+                        bordergray: '#C8D6DF', // Cool grey border
+                        textsec: '#596D7A' // Secondary text (cool grey)
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0" rel="stylesheet" />
+</head>
+<body class="antialiased overflow-hidden">
+
+    <!-- INTRO SCREEN -->
+    <div id="intro-screen">
+        <div class="intro-spline-bg">
+            <iframe src='https://my.spline.design/r4xbot-Y35DXBdfh4yMX4N5pmvItchG/' frameborder='0' width='100%' height='100%' title='3D Intro Background' loading='lazy'></iframe>
+        </div>
+        <div class="intro-overlay"></div>
+        <div class="intro-content">
+            <h1 class="intro-title">Welcome</h1>
+            <p class="intro-subtitle">To My Portfolio</p>
+        </div>
+        <button id="btn-explore" class="btn-explore">
+            Explore <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </button>
+    </div>
+
+    <!-- Ambient Decor Shapes -->
+    <div class="ambient-shape bg-primary/20 w-96 h-96 top-0 left-0"></div>
+    <div class="ambient-shape bg-bg/30 w-[500px] h-[500px] bottom-0 right-0"></div>
+    <div class="ambient-shape bg-cream/40 w-80 h-80 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
+
+    <!-- Floating Navigation -->
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 nav-glass rounded-full px-8 py-3 flex items-center justify-between w-[90%] max-w-4xl transition-all duration-300">
+        <a href="#home" class="font-serif font-bold text-xl text-charcoal tracking-wide">Luisse.</a>
+        
+        <div class="hidden md:flex items-center space-x-8">
+            <a href="#home" class="text-primary-deep font-semibold text-sm border-b-2 border-primary-deep pb-1">Home</a>
+            <a href="#about" class="text-textsec hover:text-charcoal font-medium text-sm transition-colors">About</a>
+            <a href="#services" class="text-textsec hover:text-charcoal font-medium text-sm transition-colors">Services</a>
+            <a href="#projects" class="text-textsec hover:text-charcoal font-medium text-sm transition-colors">Projects</a>
+        </div>
+
+        <a href="#contact" class="hidden md:inline-flex items-center justify-center px-6 py-2.5 bg-primary-deep text-white text-sm font-semibold rounded-full primary-glow transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary-hover">
+            Let's Talk
+        </a>
+
+        <button class="md:hidden text-charcoal">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </nav>
+
+    <main class="relative z-10 pt-32 pb-20 px-6 md:px-12 max-w-7xl mx-auto">
+        
+        <!-- HERO SECTION -->
+        <section id="home" class="min-h-[80vh] flex flex-col md:flex-row items-center justify-between gap-12 mt-12 mb-32">
+            <!-- Left Side -->
+            <div class="w-full md:w-1/2 space-y-8">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-bordergray bg-white/50 text-xs font-bold tracking-widest text-textsec uppercase">
+                    <span class="w-2 h-2 rounded-full bg-primary-deep"></span>
+                    Web Developer & UI/UX Designer
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl font-serif text-charcoal leading-tight">
+                    Designing the <br>
+                    <span class="text-primary-deep">Future</span>
+                </h1>
+                
+                <p class="text-lg text-textsec max-w-md leading-relaxed">
+                    Hello, I'm <span class="font-semibold text-charcoal">Luisse Mardiana</span>. I build modern, functional, and responsive digital experiences with a focus on clean code and elegant UI/UX design.
+                </p>
+                
+                <div class="flex flex-wrap items-center gap-4 pt-4">
+                    <a href="#projects" class="px-8 py-3.5 bg-primary-deep text-white font-semibold rounded-full primary-glow transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary-hover">
+                        View Work
+                    </a>
+                    <a href="#contact" class="px-8 py-3.5 bg-transparent text-primary-deep border border-primary-deep font-semibold rounded-full transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-primary-deep/10">
+                        Let's Talk
+                    </a>
+                </div>
+                
+                <div class="flex items-center gap-5 pt-6 text-primary-deep">
+                    <a href="https://github.com/luissemardiana" target="_blank" class="hover:-translate-y-1 transition-transform p-2 bg-white/50 rounded-full border border-bordergray"><span class="material-symbols-outlined">code</span></a>
+                    <a href="https://linkedin.com/in/luisse-mardiana-4a8240427/" target="_blank" class="hover:-translate-y-1 transition-transform p-2 bg-white/50 rounded-full border border-bordergray"><span class="material-symbols-outlined">work</span></a>
+                    <a href="mailto:Lysze149@gmail.com" class="hover:-translate-y-1 transition-transform p-2 bg-white/50 rounded-full border border-bordergray"><span class="material-symbols-outlined">mail</span></a>
+                </div>
+            </div>
+
+                        <!-- Right Side (Profile Image L1) -->
+            <div class="w-full md:w-[45%] relative mt-12 md:mt-0 flex justify-center md:justify-end">
+                <div class="w-4/5 sm:w-2/3 md:w-full max-w-sm relative z-10">
+                    <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border-4 border-white/50">
+                        <img src="assets/images/L1.jpeg" alt="Luisse Mardiana" class="w-full h-full object-cover transition-transform duration-1000 hover:scale-105">
+                    </div>
+                    <!-- Decorative background elements -->
+                    <div class="absolute -top-6 -right-6 w-32 h-32 bg-primary/20 rounded-full -z-10 blur-2xl"></div>
+                    <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-primary-deep/10 rounded-full -z-10 blur-2xl"></div>
+                    <div class="absolute top-1/2 -right-6 w-14 h-14 bg-white/60 backdrop-blur-md rounded-full shadow-lg border border-white flex items-center justify-center -z-1 animate-bounce" style="animation-duration: 3s;">
+                        <span class="material-symbols-outlined text-primary-deep text-2xl">star</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="py-20">
+            <div class="glass-card p-10 md:p-16 flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/3 relative">
+                    <div class="aspect-[4/5] bg-bg rounded-2xl overflow-hidden relative shadow-lg">
+                        <!-- Profile Picture -->
+                        <img src="assets/images/L2.jpeg" alt="Luisse Mardiana" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-cream rounded-full -z-10 blur-xl"></div>
+                </div>
+                <div class="w-full md:w-2/3 space-y-6">
+                    <span class="text-primary-deep text-sm font-bold uppercase tracking-widest block mb-2">About Me</span>
+                    <h2 class="text-3xl md:text-4xl font-serif text-charcoal font-semibold">Transforming Ideas into <br> <span class="text-primary-deep">Digital Solutions</span></h2>
+                    
+                    <p class="text-textsec text-lg leading-relaxed">
+                        Saya merupakan mahasiswa Sistem Informasi yang memiliki ketertarikan mendalam dalam pengembangan website, UI/UX Design, dan Artificial Intelligence. 
+                    </p>
+                    <p class="text-textsec text-lg leading-relaxed">
+                        Saya memiliki pengalaman membangun aplikasi berbasis web modern menggunakan PHP dan MySQL mulai dari tahap analisis kebutuhan, desain antarmuka, implementasi sistem, pengujian, hingga deployment. 
+                    </p>
+                    <p class="text-textsec text-lg leading-relaxed">
+                        Saya mampu bekerja secara mandiri maupun dalam tim, dengan dedikasi untuk menciptakan aplikasi yang responsif, berestetika tinggi, dan mudah digunakan.
+                    </p>
+                    
+                    <div class="pt-6 border-t border-bordergray/50">
+                        <a href="CV_Luisse Mardiana.html" target="_blank" class="inline-flex items-center gap-3 px-8 py-3.5 bg-primary-deep text-white font-semibold rounded-full primary-glow transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary-hover">
+                            <span class="material-symbols-outlined text-xl">download</span>
+                            Download CV
+                        </a>
+                    </div>
+
+                    <!-- Running Animation (Marquee) -->
+                    <div class="marquee-container-inner">
+                        <div class="marquee-content">
+                            <span>Available For Freelance</span>
+                            <span>Let's Work Together</span>
+                            <span>Creative Thinker</span>
+                            <span>Problem Solver</span>
+                            <span>Passionate Developer</span>
+                            <span>UI/UX Enthusiast</span>
+                            
+                            <!-- Duplicate for infinite loop -->
+                            <span>Available For Freelance</span>
+                            <span>Let's Work Together</span>
+                            <span>Creative Thinker</span>
+                            <span>Problem Solver</span>
+                            <span>Passionate Developer</span>
+                            <span>UI/UX Enthusiast</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+                <!-- SKILLS SECTION -->
+        <section id="skills" class="py-20">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-primary-deep text-sm font-bold uppercase tracking-widest block mb-3">Expertise</span>
+                <h2 class="text-4xl md:text-5xl font-serif text-charcoal">My Skills</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Database -->
+                <div class="glass-card p-8">
+                    <h3 class="text-xl font-serif font-semibold text-primary-deep mb-6 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-2xl">database</span> Database
+                    </h3>
+                    <div class="space-y-4">
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">phpMyAdmin</span><span class="text-sm font-bold text-primary-deep">95%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 95%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">MySQL</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Database Design</span><span class="text-sm font-bold text-primary-deep">85%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 85%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">ERD</span><span class="text-sm font-bold text-primary-deep">85%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 85%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">SQL Query</span><span class="text-sm font-bold text-primary-deep">80%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 80%;"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- Intelligent Systems -->
+                <div class="glass-card p-8">
+                    <h3 class="text-xl font-serif font-semibold text-primary-deep mb-6 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-2xl">memory</span> Intelligent Systems
+                    </h3>
+                    <div class="space-y-4">
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Content-Based Filtering</span><span class="text-sm font-bold text-primary-deep">81%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 81%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Cosine Similarity</span><span class="text-sm font-bold text-primary-deep">80%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 80%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Data Preprocessing</span><span class="text-sm font-bold text-primary-deep">80%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 80%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Machine Learning (Dasar)</span><span class="text-sm font-bold text-primary-deep">75%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 75%;"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- Programming -->
+                <div class="glass-card p-8">
+                    <h3 class="text-xl font-serif font-semibold text-primary-deep mb-6 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-2xl">code</span> Programming
+                    </h3>
+                    <div class="space-y-4">
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">PHP</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Tailwind CSS</span><span class="text-sm font-bold text-primary-deep">85%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 85%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">JavaScript</span><span class="text-sm font-bold text-primary-deep">85%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 85%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Python</span><span class="text-sm font-bold text-primary-deep">80%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 80%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">C++</span><span class="text-sm font-bold text-primary-deep">70%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 70%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Java (Dasar)</span><span class="text-sm font-bold text-primary-deep">65%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 65%;"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="glass-card p-8">
+                    <h3 class="text-xl font-serif font-semibold text-primary-deep mb-6 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-2xl">groups</span> Soft Skills
+                    </h3>
+                    <div class="space-y-4">
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Teamwork</span><span class="text-sm font-bold text-primary-deep">95%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 95%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Fast Learner</span><span class="text-sm font-bold text-primary-deep">95%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 95%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Problem Solving</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Communication</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Adaptability</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Critical Thinking</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Time Management</span><span class="text-sm font-bold text-primary-deep">85%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 85%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Detail Oriented</span><span class="text-sm font-bold text-primary-deep">85%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 85%;"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="glass-card p-8">
+                    <h3 class="text-xl font-serif font-semibold text-primary-deep mb-6 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-2xl">handyman</span> Tools
+                    </h3>
+                    <div class="space-y-4">
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Visual Studio Code</span><span class="text-sm font-bold text-primary-deep">95%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 95%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">XAMPP</span><span class="text-sm font-bold text-primary-deep">95%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 95%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">GitHub</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Canva</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Figma</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Git</span><span class="text-sm font-bold text-primary-deep">85%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 85%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Google Colab</span><span class="text-sm font-bold text-primary-deep">80%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 80%;"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- UI/UX Design -->
+                <div class="glass-card p-8">
+                    <h3 class="text-xl font-serif font-semibold text-primary-deep mb-6 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-2xl">design_services</span> UI/UX Design
+                    </h3>
+                    <div class="space-y-4">
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Responsive Interface</span><span class="text-sm font-bold text-primary-deep">95%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 95%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Mobile First Design</span><span class="text-sm font-bold text-primary-deep">95%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 95%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Figma</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Wireframe</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">User Flow</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Prototype</span><span class="text-sm font-bold text-primary-deep">85%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 85%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Design System</span><span class="text-sm font-bold text-primary-deep">80%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 80%;"></div></div></div>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="glass-card p-8 md:col-span-2 lg:col-span-3 lg:w-2/3 lg:mx-auto">
+                    <h3 class="text-xl font-serif font-semibold text-primary-deep mb-6 flex items-center justify-center gap-2">
+                        <span class="material-symbols-outlined text-2xl">laptop_mac</span> Web Development
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">HTML5</span><span class="text-sm font-bold text-primary-deep">95%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 95%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Responsive Web Design</span><span class="text-sm font-bold text-primary-deep">95%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 95%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">PHP</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">CSS3</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Bootstrap 5</span><span class="text-sm font-bold text-primary-deep">90%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 90%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">Tailwind CSS</span><span class="text-sm font-bold text-primary-deep">85%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 85%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">JavaScript</span><span class="text-sm font-bold text-primary-deep">85%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 85%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">MySQL</span><span class="text-sm font-bold text-primary-deep">85%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 85%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">CodeIgniter</span><span class="text-sm font-bold text-primary-deep">80%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 80%;"></div></div></div>
+                        <div><div class="flex justify-between mb-1"><span class="text-sm font-semibold text-charcoal">REST API (Dasar)</span><span class="text-sm font-bold text-primary-deep">75%</span></div><div class="progress-track"><div class="progress-bar bg-primary" style="width: 75%;"></div></div></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="py-20">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-primary-deep text-sm font-bold uppercase tracking-widest block mb-3">Journey</span>
+                <h2 class="text-4xl md:text-5xl font-serif text-charcoal">Experience</h2>
+            </div>
+            
+            <div class="max-w-3xl mx-auto px-4 md:px-0">
+                <div class="relative border-l-2 border-primary-muted pl-8 ml-4 md:ml-0 py-4">
+                    <!-- Timeline Dot -->
+                    <div class="absolute -left-[11px] top-10 w-5 h-5 rounded-full border-4 border-bg-light bg-primary-deep shadow-md"></div>
+                    
+                    <div class="glass-card p-8">
+                        <h3 class="text-2xl font-serif font-semibold text-primary-deep mb-1">Web Developer & UI/UX Designer</h3>
+                        <h4 class="text-lg font-medium text-charcoal mb-3">Proyek Akademik & Pribadi</h4>
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 bg-white border border-bordergray rounded-full text-sm font-semibold text-textsec mb-6">
+                            <span class="material-symbols-outlined text-sm">calendar_month</span> Oct 2023 - Present
+                        </div>
+                        
+                        <div class="space-y-4 text-textsec leading-relaxed">
+                            <p>
+                                Selama perkuliahan saya telah mengerjakan berbagai proyek pengembangan website mulai dari tahap analisis kebutuhan, perancangan UI/UX, pembuatan database, implementasi sistem, pengujian, hingga deployment. Pengalaman tersebut membuat saya terbiasa bekerja dengan teknologi web modern dan menerapkan praktik pengembangan perangkat lunak yang baik.
+                            </p>
+                            <p class="font-semibold text-charcoal pt-2">Role yang pernah saya jalankan:</p>
+                            <ul class="list-decimal pl-5 space-y-1">
+                                <li>Full Stack Developer</li>
+                                <li>System Analyst</li>
+                                <li>UI/UX Designer</li>
+                            </ul>
+                            <p class="pt-2">
+                                <span class="font-semibold text-charcoal">Tujuan Karier:</span> Saya ingin berkarier sebagai Web Developer atau Full Stack Developer yang mampu membangun aplikasi web modern, responsif, aman, dan memberikan pengalaman pengguna terbaik. Saya juga memiliki minat untuk terus belajar mengenai UI/UX Design serta penerapan Artificial Intelligence dalam pengembangan aplikasi web.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="py-20">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-primary-deep text-sm font-bold uppercase tracking-widest block mb-3">What I Do</span>
+                <h2 class="text-4xl md:text-5xl font-serif text-charcoal">Services & Capabilities</h2>
+                <p class="mt-4 text-textsec text-lg">Delivering comprehensive digital solutions from planning to deployment.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Service 1 -->
+                <div class="glass-card p-8 group">
+                    <div class="w-12 h-12 rounded-xl bg-bg-light flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors duration-300">
+                        <span class="material-symbols-outlined text-primary-deep text-2xl">web</span>
+                    </div>
+                    <span class="text-4xl font-serif text-bordergray font-light absolute top-6 right-8 group-hover:text-primary-deep/20 transition-colors">01</span>
+                    <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">Web Development</h3>
+                    <p class="text-textsec text-sm leading-relaxed mb-6">Building responsive, scalable, and secure websites and web applications using modern technologies like PHP, CodeIgniter, and JavaScript.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs font-semibold text-primary-deep bg-primary-deep/10 px-2 py-1 rounded">PHP</span>
+                        <span class="text-xs font-semibold text-primary-deep bg-primary-deep/10 px-2 py-1 rounded">CodeIgniter</span>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="glass-card p-8 group">
+                    <div class="w-12 h-12 rounded-xl bg-bg-light flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors duration-300">
+                        <span class="material-symbols-outlined text-primary-deep text-2xl">design_services</span>
+                    </div>
+                    <span class="text-4xl font-serif text-bordergray font-light absolute top-6 right-8 group-hover:text-primary-deep/20 transition-colors">02</span>
+                    <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">UI/UX Design</h3>
+                    <p class="text-textsec text-sm leading-relaxed mb-6">Designing intuitive user interfaces and seamless user experiences with a focus on mobile-first approaches and user flows.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs font-semibold text-primary-muted bg-primary-muted/10 px-2 py-1 rounded">Figma</span>
+                        <span class="text-xs font-semibold text-primary-muted bg-primary-muted/10 px-2 py-1 rounded">Prototyping</span>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="glass-card p-8 group">
+                    <div class="w-12 h-12 rounded-xl bg-bg-light flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors duration-300">
+                        <span class="material-symbols-outlined text-primary-deep text-2xl">account_tree</span>
+                    </div>
+                    <span class="text-4xl font-serif text-bordergray font-light absolute top-6 right-8 group-hover:text-primary-deep/20 transition-colors">03</span>
+                    <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">System Analysis</h3>
+                    <p class="text-textsec text-sm leading-relaxed mb-6">Analyzing requirements and designing system architectures, databases, and intelligent recommendation systems.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs font-semibold text-taupe bg-taupe/10 px-2 py-1 rounded">MySQL</span>
+                        <span class="text-xs font-semibold text-taupe bg-taupe/10 px-2 py-1 rounded">AI/ML</span>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="glass-card p-8 group">
+                    <div class="w-12 h-12 rounded-xl bg-bg-light flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors duration-300">
+                        <span class="material-symbols-outlined text-primary-deep text-2xl">dns</span>
+                    </div>
+                    <span class="text-4xl font-serif text-bordergray font-light absolute top-6 right-8 group-hover:text-primary-deep/20 transition-colors">04</span>
+                    <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">System Engineering</h3>
+                    <p class="text-textsec text-sm leading-relaxed mb-6">Configuring, managing, and maintaining server infrastructures, ensuring high availability, security, and optimal performance.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs font-semibold text-charcoal bg-charcoal/5 px-2 py-1 rounded">Linux / Server</span>
+                        <span class="text-xs font-semibold text-charcoal bg-charcoal/5 px-2 py-1 rounded">Infrastructure</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="py-20">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <span class="text-primary-deep text-sm font-bold uppercase tracking-widest block mb-3">Portfolio</span>
+                    <h2 class="text-4xl md:text-5xl font-serif text-charcoal">Selected Works</h2>
+                </div>
+                <a href="#" class="mt-6 md:mt-0 inline-flex items-center gap-2 text-primary-deep font-semibold hover:text-primary-hover transition-colors">
+                    View All Projects <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </a>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Project 1: SaladBunda -->
+                <div class="glass-card overflow-hidden flex flex-col md:flex-row items-center gap-8 p-6 md:p-8">
+                    <div class="w-full md:w-1/2 aspect-video bg-bg-light rounded-xl overflow-hidden relative flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=2070&auto=format&fit=crop" alt="SaladBunda" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+                    </div>
+                    <div class="w-full md:w-1/2 space-y-4">
+                        <h3 class="text-2xl font-serif font-semibold text-charcoal">SaladBunda</h3>
+                        <p class="text-textsec leading-relaxed">
+                            A healthy food system built to manage and order fresh salads. Includes a modern UI/UX for seamless ordering and an integrated admin system.
+                        </p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-3 py-1 bg-white border border-bordergray rounded-full text-xs text-charcoal font-medium">PHP</span>
+                            <span class="px-3 py-1 bg-white border border-bordergray rounded-full text-xs text-charcoal font-medium">MySQL</span>
+                            <span class="px-3 py-1 bg-white border border-bordergray rounded-full text-xs text-charcoal font-medium">Bootstrap</span>
+                        </div>
+                        <div class="pt-4 flex gap-3">
+                            <a href="https://github.com/luissemardiana/SaladBunda" target="_blank" class="inline-flex items-center gap-2 px-6 py-2.5 bg-transparent border border-primary-deep text-primary-deep text-sm font-semibold rounded-full transition-all hover:bg-primary-deep hover:text-white">
+                                <span class="material-symbols-outlined text-sm">code</span> Source Code
+                            </a>
+                            <a href="https://saladbunda.my.id/auth/login" target="_blank" class="inline-flex items-center gap-2 px-6 py-2.5 bg-primary-deep text-white text-sm font-semibold rounded-full primary-glow transition-all hover:bg-primary-hover">
+                                Live Demo <span class="material-symbols-outlined text-sm">open_in_new</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass-card overflow-hidden flex flex-col md:flex-row-reverse items-center gap-8 p-6 md:p-8">
+                    <div class="w-full md:w-1/2 aspect-video bg-bg-light rounded-xl overflow-hidden relative flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=2053&auto=format&fit=crop" alt="Nusanutri" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+                    </div>
+                    <div class="w-full md:w-1/2 space-y-4">
+                        <h3 class="text-2xl font-serif font-semibold text-charcoal">Nusanutri - Healthy Food System</h3>
+                        <p class="text-textsec leading-relaxed">
+                            A healthy food recommendation system based on nutritional data using Content-Based Filtering and Cosine Similarity. Features a comprehensive admin dashboard for food data management.
+                        </p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-3 py-1 bg-white border border-bordergray rounded-full text-xs text-charcoal font-medium">PHP</span>
+                            <span class="px-3 py-1 bg-white border border-bordergray rounded-full text-xs text-charcoal font-medium">MySQL</span>
+                            <span class="px-3 py-1 bg-white border border-bordergray rounded-full text-xs text-charcoal font-medium">Python</span>
+                        </div>
+                        <div class="pt-4 flex flex-wrap gap-3">
+                            <a href="https://github.com/AdeliaRestiana/Nusa-Nutrisi" target="_blank" class="inline-flex items-center gap-2 px-6 py-2.5 bg-transparent border border-primary-deep text-primary-deep text-sm font-semibold rounded-full transition-all hover:bg-primary-deep hover:text-white">
+                                <span class="material-symbols-outlined text-sm">code</span> Source Code
+                            </a>
+                            <span class="inline-flex items-center gap-2 px-6 py-2.5 bg-taupe text-white text-sm font-semibold rounded-full cursor-not-allowed">
+                                Coming Soon <span class="material-symbols-outlined text-sm">schedule</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="glass-card overflow-hidden flex flex-col md:flex-row items-center gap-8 p-6 md:p-8">
+                    <div class="w-full md:w-1/2 aspect-video bg-bg-light rounded-xl overflow-hidden relative flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?q=80&w=2069&auto=format&fit=crop" alt="Pharmacy System" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+                    </div>
+                    <div class="w-full md:w-1/2 space-y-4">
+                        <h3 class="text-2xl font-serif font-semibold text-charcoal">Pharmacy Management System</h3>
+                        <p class="text-textsec leading-relaxed">
+                            A comprehensive web-based pharmacy management system built with CodeIgniter. Handles medicine inventory, supplier data, sales transactions, reporting, and a full admin dashboard.
+                        </p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-3 py-1 bg-white border border-bordergray rounded-full text-xs text-charcoal font-medium">CodeIgniter</span>
+                            <span class="px-3 py-1 bg-white border border-bordergray rounded-full text-xs text-charcoal font-medium">MySQL</span>
+                            <span class="px-3 py-1 bg-white border border-bordergray rounded-full text-xs text-charcoal font-medium">Bootstrap</span>
+                        </div>
+                        <div class="pt-4 flex flex-wrap gap-3">
+                            <a href="https://github.com/AdeliaRestiana/Apotek-Friendly" target="_blank" class="inline-flex items-center gap-2 px-6 py-2.5 bg-transparent border border-primary-deep text-primary-deep text-sm font-semibold rounded-full transition-all hover:bg-primary-deep hover:text-white">
+                                <span class="material-symbols-outlined text-sm">code</span> Source Code
+                            </a>
+                            <a href="http://apotekfriendly.my.id/" target="_blank" class="inline-flex items-center gap-2 px-6 py-2.5 bg-primary-deep text-white text-sm font-semibold rounded-full primary-glow transition-all hover:bg-primary-hover">
+                                Live Demo <span class="material-symbols-outlined text-sm">open_in_new</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-bg-light pt-20 pb-10 border-t border-bordergray mt-20">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-16">
+                <div class="w-full md:w-1/3">
+                    <h2 class="font-serif font-bold text-3xl text-primary-deep mb-4">Luisse.</h2>
+                    <p class="text-textsec mb-6">
+                        Information Systems Student & Web Developer focused on creating elegant and functional digital experiences.
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Lysze149@gmail.com" target="_blank" class="w-10 h-10 rounded-full bg-white border border-bordergray flex items-center justify-center text-charcoal hover:bg-primary-deep hover:text-white hover:border-primary-deep transition-colors">
+                            <span class="material-symbols-outlined text-[20px]">mail</span>
+                        </a>
+                        <a href="https://linkedin.com/in/luisse-mardiana-4a8240427/" target="_blank" class="w-10 h-10 rounded-full bg-white border border-bordergray flex items-center justify-center text-charcoal hover:bg-primary-deep hover:text-white hover:border-primary-deep transition-colors">
+                            <span class="material-symbols-outlined text-[20px]">work</span>
+                        </a>
+                        <a href="https://github.com/luissemardiana" target="_blank" class="w-10 h-10 rounded-full bg-white border border-bordergray flex items-center justify-center text-charcoal hover:bg-primary-deep hover:text-white hover:border-primary-deep transition-colors">
+                            <span class="material-symbols-outlined text-[20px]">code</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="w-full md:w-2/3 flex justify-between md:justify-end gap-12 md:gap-24">
+                    <div>
+                        <h4 class="font-semibold text-charcoal mb-4">Navigation</h4>
+                        <ul class="space-y-3">
+                            <li><a href="#home" class="text-textsec hover:text-primary-deep transition-colors">Home</a></li>
+                            <li><a href="#about" class="text-textsec hover:text-primary-deep transition-colors">About</a></li>
+                            <li><a href="#services" class="text-textsec hover:text-primary-deep transition-colors">Services</a></li>
+                            <li><a href="#projects" class="text-textsec hover:text-primary-deep transition-colors">Projects</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-charcoal mb-4">Contact Info</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-center gap-2 text-textsec"><span class="material-symbols-outlined text-[18px]">location_on</span> Yogyakarta</li>
+                            <li class="flex items-center gap-2 text-textsec"><span class="material-symbols-outlined text-[18px]">phone</span> 082154905462</li>
+                            <li class="flex items-center gap-2 text-textsec"><span class="material-symbols-outlined text-[18px]">mail</span> Lysze149@gmail.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-bordergray flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-textsec text-sm">© 2026 Luisse Mardiana. All rights reserved.</p>
+                <p class="text-textsec text-sm">Designed with <span class="text-primary-deep">♥</span> in Minimalist Style</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple JS for smooth scroll and nav active states (optional) -->
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
+
